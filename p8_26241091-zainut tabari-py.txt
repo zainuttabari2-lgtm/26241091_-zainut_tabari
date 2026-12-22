@@ -1,0 +1,28 @@
+ #Program Analisis Dua Digit Terakhir NIM#
+
+nama = input("Masukkan nama: ")
+nim = input("Masukkan NIM: ")
+
+# Mengambil dua digit terakhir NIM
+dua_digit = nim[-2:]
+angka = int(dua_digit)
+
+# Menampilkan identitas
+print("\n========== ANALISIS NIM ==========")
+print("Nama               :", nama.title())
+print("NIM                :", nim)
+print("Dua digit akhir    :", dua_digit)
+
+# IF-ELSE pertama: Genap atau Ganjil
+if angka % 2 == 0:
+    print("Jenis bilangan     : Genap")
+else:
+    print("Jenis bilangan     : Ganjil")
+
+# IF-ELSE kedua: Kategori angka
+if angka >= 50:
+    print("Kategori angka     : 50 atau lebih")
+else:
+    print("Kategori angka     : Kurang dari 50")
+
+print("=================================")
