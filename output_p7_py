@@ -1,0 +1,38 @@
+Masukkan nama: zainut tabari
+Masukkan NIM : 26241091
+======= MANIPULASI STRING =======
+Nama Kapital : ZAINUT TABARI
+Nama Title   : Zainut Tabari
+Panjang Nama : 13
+Huruf Awal   : z
+Huruf Akhir  : i
+Awal NIM     : 26
+Akhir NIM    : 91
+NIM Diulang  : 2624109126241091
+=================================
+PS C:\Users\Hype AMD\Documents\p7_26241091_zainut tabari_py> nama = input("Masukkan nama: ").strip()
+>> nim = input("Masukkan NIM : ").strip()
+>> 
+>> print("======= MANIPULASI STRING =======")
+>> 
+>> # 1. Tampilkan nama dalam huruf kapital semua
+>> print("Nama Kapital :", nama.upper())
+>> 
+>> # 2. Tampilkan nama dengan huruf awal kapital
+>> print("Nama Title   :", nama.title())
+>> 
+>> # 3. Hitung panjang nama
+>> print("Panjang Nama :", len(nama))
+>> 
+>> # 4. Tampilkan huruf pertama dan terakhir nama
+>> print("Huruf Awal   :", nama[0])
+>> print("Huruf Akhir  :", nama[-1])
+>> 
+>> # 5. Ambil dua karakter awal dan akhir NIM
+>> print("Awal NIM     :", nim[:2])
+>> print("Akhir NIM    :", nim[-2:])
+>> 
+>> # 6. Ulangi NIM sebanyak dua kali
+>> print("NIM Diulang  :", nim * 2)
+>> 
+>> print("=================================")c
